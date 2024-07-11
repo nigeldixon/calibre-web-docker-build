@@ -25,5 +25,3 @@ jobs:
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git commit -am "New commits to develop branch"
           git push
-      - name: Call docker publish
-        uses: ./.github/workflows/docker-publish.yml
