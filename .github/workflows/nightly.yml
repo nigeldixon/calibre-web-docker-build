@@ -36,7 +36,7 @@ jobs:
       - name: Process changes
         id: changes
         run: |
-          git config --global user.name 'Release Bot'
+          git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
           git add dependencies.txt
           git commit -m "Update dependency versions" && modified=1 || modified=0 
