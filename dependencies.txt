@@ -1,4 +1,4 @@
 calibre-web: 381763903a8b55c8849e97b5e7c819a62d3014ea
 kcc: 2d725a36ef1ea03405994fe9410dd477d8ba3b9c
-calibre: 9.20.0
+calibre: 9.21.0
 kepubify: v5.1.0
